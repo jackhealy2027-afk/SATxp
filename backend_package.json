@@ -1,0 +1,9 @@
+{
+  "name": "satxp-backend",
+  "version": "1.0.0",
+  "description": "SATxp AI backend — Vercel serverless proxy for Anthropic API",
+  "private": true,
+  "engines": {
+    "node": "18.x"
+  }
+}
